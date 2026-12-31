@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Sales Forecasting (Python) — Naeem Ahmed</title>
+  <meta name="description" content="Python time-series sales forecasting project analyzing historical demand seasonality and evaluating baseline forecasting models.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="theme-violet">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">NA</span>
+        <span>Naeem Ahmed</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#projects">Projects</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <details class="nav-mobile">
+        <summary>Menu</summary>
+        <div class="nav-mobile-panel">
+          <a href="../index.html">Home</a>
+          <a href="../index.html#projects">All Projects</a>
+          <a href="../index.html#contact">Contact</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="detail-hero">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../index.html#projects">Projects</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Business Sales Forecasting</span>
+        <a class="back-link" href="../index.html#projects">&larr; Back to projects</a>
+      </nav>
+
+      <div class="card detail-header-card">
+        <div class="detail-meta-row">
+          <span class="eyebrow">Predictive Analytics</span>
+          <span class="tool-tag">Python</span>
+          <span class="tool-tag">Pandas</span>
+          <span class="tool-tag">Time-Series</span>
+          <span class="status-badge status-completed">Completed</span>
+        </div>
+        <h1 class="detail-title">Business Sales Forecasting</h1>
+        <p class="detail-subtitle">Python forecasting project focused on analyzing historical sales trends and seasonality to estimate future demand with evaluated baseline models.</p>
+      </div>
+    </section>
+
+    <div class="detail-stack">
+      <!-- Output Overview -->
+      <section class="card showcase-card" aria-labelledby="output-heading">
+        <div class="showcase-header">
+          <h2 id="output-heading" class="showcase-title">Output Overview</h2>
+          <span class="tool-tag">Python Notebook</span>
+        </div>
+        <div class="preview-withheld">
+          <span class="preview-withheld-icon" aria-hidden="true">SF</span>
+          <h3 style="font-size: 1.15rem;">Time-Series Analysis &amp; Evaluation Notebook</h3>
+          <p style="max-width: 56ch;">Visualizes historical sales, seasonal patterns, and actual-versus-predicted trends evaluated using MAE, RMSE, and MAPE.</p>
+        </div>
+      </section>
+
+      <!-- Overview -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Overview &amp; Business Problem</h2>
+          <p>Analyze historical sales data, identify trends and seasonal patterns, and build a basic forecasting model to support sales planning and demand estimation.</p>
+          <p style="margin-top: 0.9rem;"><strong>Business problem:</strong> How can businesses use historical sales information to estimate future demand, understand seasonal patterns, and improve sales and inventory planning?</p>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Objectives</h2>
+          <ul>
+            <li>Analyze historical sales trends.</li>
+            <li>Identify monthly and seasonal patterns.</li>
+            <li>Examine sales variations across product categories.</li>
+            <li>Develop a basic baseline sales forecasting model.</li>
+            <li>Compare actual sales with predicted sales and evaluate error metrics.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Dataset Details -->
+      <section class="card">
+        <h2 class="block-title">Dataset Details</h2>
+        <div class="kv-grid">
+          <div class="kv-item">
+            <div class="kv-label">Dataset Name</div>
+            <div class="kv-val">Retail Sales / Superstore Sales Dataset</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Target Source</div>
+            <div class="kv-val">Public sales dataset (e.g., Kaggle)</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Target Span</div>
+            <div class="kv-val">2&ndash;3 years of historical sales</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Structure</div>
+            <div class="kv-val">1 primary dataset (CSV / Excel)</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Analytical Process -->
+      <section class="card">
+        <h2 class="block-title">Analytical Process</h2>
+        <ol class="process-flow">
+          <li class="process-step">
+            <span class="step-num">1</span>
+            <span class="step-name">Collect</span>
+            <span class="step-desc">Load multi-year historical sales records into Python using Pandas.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">2</span>
+            <span class="step-name">Clean</span>
+            <span class="step-desc">Inspect missing values, duplicates, and convert order dates to datetime.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">3</span>
+            <span class="step-name">Model</span>
+            <span class="step-desc">Aggregate sales weekly or monthly and train a baseline forecasting model.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">4</span>
+            <span class="step-name">Analyse</span>
+            <span class="step-desc">Compare actual versus predicted values using MAE, RMSE, and MAPE.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">5</span>
+            <span class="step-name">Visualise</span>
+            <span class="step-desc">Plot historical, seasonal, and forecasted sales trends with Matplotlib and Seaborn.</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- KPIs to Be Measured -->
+      <section class="card">
+        <h2 class="block-title">Tracked KPIs &amp; Metrics</h2>
+        <div class="kv-grid">
+          <div class="kv-item"><div class="kv-label">KPI</div><div class="kv-val">Historical Sales</div></div>
+          <div class="kv-item"><div class="kv-label">KPI</div><div class="kv-val">Average Monthly Sales</div></div>
+          <div class="kv-item"><div class="kv-label">KPI</div><div class="kv-val">Sales Growth Rate</div></div>
+          <div class="kv-item"><div class="kv-label">KPI</div><div class="kv-val">Forecasted Sales</div></div>
+          <div class="kv-item"><div class="kv-label">Metric</div><div class="kv-val">Mean Absolute Error (MAE)</div></div>
+          <div class="kv-item"><div class="kv-label">Metric</div><div class="kv-val">Root Mean Squared Error (RMSE)</div></div>
+        </div>
+      </section>
+
+      <!-- Skills & Deliverables -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Skills Demonstrated</h2>
+          <ul class="chip-list">
+            <li class="chip-3d">Python</li>
+            <li class="chip-3d">Jupyter Notebook</li>
+            <li class="chip-3d">Pandas &amp; NumPy</li>
+            <li class="chip-3d">Matplotlib &amp; Seaborn</li>
+            <li class="chip-3d">Scikit-learn / Time-Series</li>
+            <li class="chip-3d">Model Evaluation</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Deliverables</h2>
+          <ul>
+            <li>Python Jupyter Notebook &amp; cleaned dataset</li>
+            <li>Exploratory data analysis &amp; forecasting model</li>
+            <li>Actual vs. predicted visualizations</li>
+            <li>Model evaluation report &amp; documentation</li>
+          </ul>
+        </article>
+      </section>
+
+      <nav class="pager" aria-label="Project navigation">
+        <a class="pager-link" href="insurance-claims.html">
+          <span class="pager-dir">&larr; Previous project</span>
+          <span class="pager-name">Health Insurance Claims Analysis</span>
+        </a>
+        <a class="pager-link next" href="crime.html">
+          <span class="pager-dir">Next project &rarr;</span>
+          <span class="pager-name">Indian Crime Analysis &ndash; 2024</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Naeem Ahmed &middot; Built with pure HTML5 &amp; CSS3</span>
+      <div class="footer-links">
+        <a href="../index.html#projects">All Projects</a>
+        <a href="https://www.linkedin.com/in/naeem-ahmed-163538a2" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/naeem1105" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indian Crime Analysis – 2024 (Excel) — Naeem Ahmed</title>
+  <meta name="description" content="Interactive Microsoft Excel dashboard analyzing crime statistics, geographical distribution, and category breakdowns for 2024.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="theme-coral">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">NA</span>
+        <span>Naeem Ahmed</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#projects">Projects</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <details class="nav-mobile">
+        <summary>Menu</summary>
+        <div class="nav-mobile-panel">
+          <a href="../index.html">Home</a>
+          <a href="../index.html#projects">All Projects</a>
+          <a href="../index.html#contact">Contact</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="detail-hero">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../index.html#projects">Projects</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Indian Crime Analysis &ndash; 2024</span>
+        <a class="back-link" href="../index.html#projects">&larr; Back to projects</a>
+      </nav>
+
+      <div class="card detail-header-card">
+        <div class="detail-meta-row">
+          <span class="eyebrow">Public Safety Analytics</span>
+          <span class="tool-tag">Excel</span>
+          <span class="tool-tag">PivotTables</span>
+          <span class="tool-tag">Slicers</span>
+          <span class="status-badge status-completed">Completed</span>
+        </div>
+        <h1 class="detail-title">Indian Crime Analysis &ndash; 2024</h1>
+        <p class="detail-subtitle">Interactive Excel dashboard built to explore crime distribution, geographical patterns, and category breakdowns to support public safety research and reporting.</p>
+      </div>
+    </section>
+
+    <div class="detail-stack">
+      <!-- Dashboard / Output FIRST & LARGE -->
+      <section class="card showcase-card" aria-labelledby="output-heading">
+        <div class="showcase-header">
+          <h2 id="output-heading" class="showcase-title">Dashboard / Output</h2>
+          <span class="tool-tag">Click image to enlarge</span>
+        </div>
+        <button class="shot-trigger" type="button" popovertarget="crime-lightbox">
+          <img src="../Images/Excel%20Project1.jpg" alt="Crime Analysis Dashboard displaying closed cases, total cases, average offender age, offender race and age-group charts, victim gender breakdown, and crime category percentage chart" loading="lazy">
+          <span class="shot-hint">Click to enlarge</span>
+        </button>
+        <p class="shot-caption">Supplied dashboard screenshot from the workspace showing case totals, category filters, offender demographics, and victim gender distribution.</p>
+
+        <div id="crime-lightbox" class="lightbox" popover>
+          <div class="lightbox-bar">
+            <span class="lightbox-title">Crime Analysis Dashboard &mdash; Screenshot</span>
+            <button class="lightbox-close" type="button" popovertarget="crime-lightbox" popovertargetaction="hide">Close</button>
+          </div>
+          <img src="../Images/Excel%20Project1.jpg" alt="Enlarged Crime Analysis Dashboard screenshot">
+        </div>
+      </section>
+
+      <!-- Overview & Objectives -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Overview &amp; Business Problem</h2>
+          <p>Developed an interactive Excel dashboard to analyze crime statistics across Indian states and Union Territories for the reporting year 2024. The project focuses on understanding crime distribution, identifying geographical patterns, and comparing crime statistics across categories.</p>
+          <p style="margin-top: 0.9rem;"><strong>Business problem:</strong> How can policymakers, law enforcement agencies, and social researchers use crime statistics to understand regional crime patterns, identify areas requiring attention, and monitor public safety trends?</p>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Project Objectives</h2>
+          <ul>
+            <li>Analyze crime distribution across Indian states and Union Territories.</li>
+            <li>Identify geographical variations in reported crime statistics.</li>
+            <li>Compare crime categories and their respective contributions.</li>
+            <li>Develop an interactive dashboard for exploring crime data.</li>
+            <li>Present findings that can support data-driven public safety discussions.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Dataset Details (Real values only) -->
+      <section class="card">
+        <h2 class="block-title">Dataset Details</h2>
+        <div class="kv-grid">
+          <div class="kv-item">
+            <div class="kv-label">Dataset Name</div>
+            <div class="kv-val">Indian Crime Analysis &ndash; 2024</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Reporting Period</div>
+            <div class="kv-val">2024</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Data Format</div>
+            <div class="kv-val">Excel (.xlsx)</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Project Type</div>
+            <div class="kv-val">Data Analysis &amp; Dashboard Development</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Analytical Process -->
+      <section class="card">
+        <h2 class="block-title">Analytical Process</h2>
+        <ol class="process-flow">
+          <li class="process-step">
+            <span class="step-num">1</span>
+            <span class="step-name">Collect</span>
+            <span class="step-desc">Imported and organized raw crime records into a structured Excel Table.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">2</span>
+            <span class="step-name">Clean</span>
+            <span class="step-desc">Checked column names, data types, missing values, and duplicate entries.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">3</span>
+            <span class="step-name">Model</span>
+            <span class="step-desc">Prepared calculated fields using Excel formulas and lookup functions.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">4</span>
+            <span class="step-name">Analyse</span>
+            <span class="step-desc">Built PivotTables to summarize geographical and categorical distributions.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">5</span>
+            <span class="step-name">Visualise</span>
+            <span class="step-desc">Designed KPI indicators, PivotCharts, and slicers, validating figures against source rows.</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Metrics Defined -->
+      <section class="card">
+        <h2 class="block-title">Tracked Metrics</h2>
+        <div class="kv-grid">
+          <div class="kv-item">
+            <div class="kv-label">KPI 1</div>
+            <div class="kv-val">Total Reported Crime Cases</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">KPI 2</div>
+            <div class="kv-val">State-wise Crime Count</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">KPI 3</div>
+            <div class="kv-val">Category-wise Crime Count</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">KPI 4</div>
+            <div class="kv-val">Highest Crime Reporting Region</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">KPI 5</div>
+            <div class="kv-val">Crime Category Contribution (%)</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Key Insights & Recommendations -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Key Insights</h2>
+          <ul>
+            <li>Highlighted geographical variations in reported crime statistics across regions.</li>
+            <li>Enabled side-by-side comparison of crime distribution across states and Union Territories.</li>
+            <li>Evaluated relative contributions across available crime categories.</li>
+            <li>Identified regions with comparatively higher reported counts for deeper review.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Recommendations</h2>
+          <ul>
+            <li><span class="rec-tag">Suggestion</span>Prioritize further investigation and resource planning in regions with higher reported counts.</li>
+            <li><span class="rec-tag">Suggestion</span>Strengthen monitoring of crime categories representing larger shares of total cases.</li>
+            <li><span class="rec-tag">Suggestion</span>Use geographical analysis to support targeted public safety planning.</li>
+            <li><span class="rec-tag">Suggestion</span>Update data regularly to monitor trends over time.</li>
+            <li><span class="rec-tag">Suggestion</span>Combine crime statistics with population data for fairer regional comparisons.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Skills, Deliverables & Excel Notes -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Skills Demonstrated</h2>
+          <ul class="chip-list">
+            <li class="chip-3d">Excel Data Cleaning</li>
+            <li class="chip-3d">PivotTables &amp; PivotCharts</li>
+            <li class="chip-3d">Lookup &amp; Conditional Formulas</li>
+            <li class="chip-3d">Data Validation</li>
+            <li class="chip-3d">Conditional Formatting</li>
+            <li class="chip-3d">KPI Development</li>
+            <li class="chip-3d">Dashboard Design</li>
+            <li class="chip-3d">Geographical &amp; Categorical Analysis</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Deliverables</h2>
+          <ul>
+            <li>Interactive Excel dashboard</li>
+            <li>Cleaned and structured Excel dataset</li>
+            <li>PivotTables and PivotCharts</li>
+            <li>Dashboard screenshots and documentation</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="card">
+        <h2 class="block-title">Excel Implementation Notes</h2>
+        <details class="tech-accordion">
+          <summary>Tools &amp; Interactive Components</summary>
+          <div class="tech-accordion-body">
+            <p>Built with Microsoft Excel Tables, PivotTables, PivotCharts, lookup and conditional formulas, data validation, conditional formatting, and interactive slicers for rapid filtering by category.</p>
+          </div>
+        </details>
+      </section>
+
+      <!-- Prev / Next -->
+      <nav class="pager" aria-label="Project navigation">
+        <a class="pager-link" href="forecasting.html">
+          <span class="pager-dir">&larr; Previous project</span>
+          <span class="pager-name">Business Sales Forecasting</span>
+        </a>
+        <a class="pager-link next" href="hospital.html">
+          <span class="pager-dir">Next project &rarr;</span>
+          <span class="pager-name">Hospital Performance Analysis</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Naeem Ahmed &middot; Built with pure HTML5 &amp; CSS3</span>
+      <div class="footer-links">
+        <a href="../index.html#projects">All Projects</a>
+        <a href="https://www.linkedin.com/in/naeem-ahmed-163538a2" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/naeem1105" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

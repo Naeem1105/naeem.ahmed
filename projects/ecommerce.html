@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Data Analysis (SQL + Python) — Naeem Ahmed</title>
+  <meta name="description" content="SQL and Python e-commerce analytics project exploring orders, product categories, payment behavior, and delivery performance.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="theme-blue">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">NA</span>
+        <span>Naeem Ahmed</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#projects">Projects</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <details class="nav-mobile">
+        <summary>Menu</summary>
+        <div class="nav-mobile-panel">
+          <a href="../index.html">Home</a>
+          <a href="../index.html#projects">All Projects</a>
+          <a href="../index.html#contact">Contact</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="detail-hero">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../index.html#projects">Projects</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">E-Commerce Data Analysis</span>
+        <a class="back-link" href="../index.html#projects">&larr; Back to projects</a>
+      </nav>
+
+      <div class="card detail-header-card">
+        <div class="detail-meta-row">
+          <span class="eyebrow">E-Commerce / Business Analytics</span>
+          <span class="tool-tag">SQL</span>
+          <span class="tool-tag">Python</span>
+          <span class="tool-tag">Pandas</span>
+          <span class="status-badge status-completed">Completed</span>
+        </div>
+        <h1 class="detail-title">E-Commerce Data Analysis</h1>
+        <p class="detail-subtitle">End-to-end e-commerce analysis covering customer orders, product categories, payment behavior, and delivery operations.</p>
+      </div>
+    </section>
+
+    <div class="detail-stack">
+      <!-- Dashboard / Output FIRST & LARGE -->
+      <section class="card showcase-card" aria-labelledby="output-heading">
+        <div class="showcase-header">
+          <h2 id="output-heading" class="showcase-title">Dashboard / Output</h2>
+          <span class="tool-tag">Click image to enlarge</span>
+        </div>
+        <button class="shot-trigger" type="button" popovertarget="ecom-lightbox">
+          <img src="../Images/E_Commerce%20Dashboard.jpg" alt="E-Commerce Business Analysis dashboard displaying orders, revenue, Brazil map, delivery analysis, product categories, and payment types" loading="lazy">
+          <span class="shot-hint">Click to enlarge</span>
+        </button>
+        <p class="shot-caption">E-Commerce Business Analysis dashboard displaying order trends, area distribution, top product categories, delivery analysis, and payment type shares.</p>
+
+        <div id="ecom-lightbox" class="lightbox" popover>
+          <div class="lightbox-bar">
+            <span class="lightbox-title">E-Commerce Data Analysis &mdash; Dashboard Screenshot</span>
+            <button class="lightbox-close" type="button" popovertarget="ecom-lightbox" popovertargetaction="hide">Close</button>
+          </div>
+          <img src="../Images/E_Commerce%20Dashboard.jpg" alt="Enlarged E-Commerce dashboard screenshot">
+        </div>
+      </section>
+
+      <!-- Overview -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Overview &amp; Business Problem</h2>
+          <p>Understand customer orders, product performance, payment behavior, and delivery fulfillment using combined SQL relational queries and Python exploratory data analysis.</p>
+          <p style="margin-top: 0.9rem;"><strong>Business problem:</strong> How can e-commerce businesses use transactional data to understand customer behavior, identify product performance trends, and improve order fulfillment and customer experience?</p>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Objectives</h2>
+          <ul>
+            <li>Analyze sales and order trends.</li>
+            <li>Identify top-performing product categories.</li>
+            <li>Understand customer purchasing behavior.</li>
+            <li>Analyze payment methods.</li>
+            <li>Evaluate delivery performance, cancellations, and delays.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Dataset Details -->
+      <section class="card">
+        <h2 class="block-title">Dataset Details</h2>
+        <div class="kv-grid">
+          <div class="kv-item">
+            <div class="kv-label">Dataset Name</div>
+            <div class="kv-val">Brazilian E-Commerce Public Dataset by Olist</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Dataset Source</div>
+            <div class="kv-val">Kaggle &ndash; Olist Brazilian E-Commerce Public Dataset</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Typical Structure</div>
+            <div class="kv-val">~9 related CSV files</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Typical Span</div>
+            <div class="kv-val">2016&ndash;2018 (commonly distributed dataset)</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Analytical Process -->
+      <section class="card">
+        <h2 class="block-title">Analytical Process</h2>
+        <ol class="process-flow">
+          <li class="process-step">
+            <span class="step-num">1</span>
+            <span class="step-name">Collect</span>
+            <span class="step-desc">Import and inspect the individual e-commerce CSV tables.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">2</span>
+            <span class="step-name">Clean</span>
+            <span class="step-desc">Resolve missing values, duplicates, date formats, and numeric types.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">3</span>
+            <span class="step-name">Model</span>
+            <span class="step-desc">Load tables into SQL and connect orders, customers, products, and payments.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">4</span>
+            <span class="step-name">Analyse</span>
+            <span class="step-desc">Combine SQL joins/CTEs with Pandas EDA for revenue and delivery analysis.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">5</span>
+            <span class="step-name">Visualise</span>
+            <span class="step-desc">Create Matplotlib and Seaborn visualizations highlighting trends and categories.</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- KPIs to Be Measured -->
+      <section class="card">
+        <h2 class="block-title">Tracked KPIs</h2>
+        <div class="kv-grid">
+          <div class="kv-item"><div class="kv-label">KPI</div><div class="kv-val">Total Orders</div></div>
+          <div class="kv-item"><div class="kv-label">KPI</div><div class="kv-val">Total Revenue</div></div>
+          <div class="kv-item"><div class="kv-label">KPI</div><div class="kv-val">Average Order Value</div></div>
+          <div class="kv-item"><div class="kv-label">KPI</div><div class="kv-val">Unique Customers</div></div>
+          <div class="kv-item"><div class="kv-label">KPI</div><div class="kv-val">Order Cancellation Rate</div></div>
+          <div class="kv-item"><div class="kv-label">KPI</div><div class="kv-val">On-Time Delivery Rate</div></div>
+          <div class="kv-item"><div class="kv-label">KPI</div><div class="kv-val">Average Delivery Time</div></div>
+        </div>
+      </section>
+
+      <!-- Skills & Deliverables -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Skills Demonstrated</h2>
+          <ul class="chip-list">
+            <li class="chip-3d">SQL / MySQL</li>
+            <li class="chip-3d">Python</li>
+            <li class="chip-3d">Pandas &amp; NumPy</li>
+            <li class="chip-3d">Matplotlib &amp; Seaborn</li>
+            <li class="chip-3d">Jupyter Notebook</li>
+            <li class="chip-3d">Exploratory Data Analysis</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Deliverables</h2>
+          <ul>
+            <li>SQL query scripts</li>
+            <li>Python Jupyter Notebook &amp; EDA charts</li>
+            <li>Cleaned datasets</li>
+            <li>Business insights report &amp; documentation</li>
+          </ul>
+        </article>
+      </section>
+
+      <nav class="pager" aria-label="Project navigation">
+        <a class="pager-link" href="hr-attrition.html">
+          <span class="pager-dir">&larr; Previous project</span>
+          <span class="pager-name">HR Analytics &amp; Employee Attrition</span>
+        </a>
+        <a class="pager-link next" href="insurance-claims.html">
+          <span class="pager-dir">Next project &rarr;</span>
+          <span class="pager-name">Health Insurance Claims Analysis</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Naeem Ahmed &middot; Built with pure HTML5 &amp; CSS3</span>
+      <div class="footer-links">
+        <a href="../index.html#projects">All Projects</a>
+        <a href="https://www.linkedin.com/in/naeem-ahmed-163538a2" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/naeem1105" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Management System (Python) — Naeem Ahmed</title>
+  <meta name="description" content="Menu-driven Python Employee Management System supporting record management, input validation, compensation calculation, and sample payroll summaries.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="theme-teal">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">NA</span>
+        <span>Naeem Ahmed</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#projects">Projects</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <details class="nav-mobile">
+        <summary>Menu</summary>
+        <div class="nav-mobile-panel">
+          <a href="../index.html">Home</a>
+          <a href="../index.html#projects">All Projects</a>
+          <a href="../index.html#contact">Contact</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="detail-hero">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../index.html#projects">Projects</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Employee Management System</span>
+        <a class="back-link" href="../index.html#projects">&larr; Back to projects</a>
+      </nav>
+
+      <div class="card detail-header-card">
+        <div class="detail-meta-row">
+          <span class="eyebrow">HR &amp; Application Development</span>
+          <span class="tool-tag">Python 3</span>
+          <span class="tool-tag">Dictionaries</span>
+          <span class="tool-tag">Validation</span>
+          <span class="status-badge status-completed">Completed</span>
+        </div>
+        <h1 class="detail-title">Employee Management System</h1>
+        <p class="detail-subtitle">Menu-driven Python application for maintaining structured employee records, validating inputs, calculating compensation, and generating sample payroll summaries.</p>
+      </div>
+    </section>
+
+    <div class="detail-stack">
+      <!-- Sample Payroll Output FIRST & LARGE -->
+      <section class="card showcase-card" aria-labelledby="output-heading">
+        <div class="showcase-header">
+          <h2 id="output-heading" class="showcase-title">Payroll Summary Output</h2>
+          <span class="status-badge status-planned">Sample Data</span>
+        </div>
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-val">8</span>
+            <span class="kpi-lbl">Sample Employee Records</span>
+            <span class="kpi-note">Manually entered sample data</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-val">&#8377;351,000</span>
+            <span class="kpi-lbl">Total Monthly Pay</span>
+            <span class="kpi-note">&#8377;351,000.00 across 8 records</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-val">Sneha Reddy</span>
+            <span class="kpi-lbl">Highest Paid Employee</span>
+            <span class="kpi-note">Employee ID: E1004</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-val">&#8377;75,000</span>
+            <span class="kpi-lbl">Highest Monthly Pay</span>
+            <span class="kpi-note">21.4% of sample monthly payroll</span>
+          </div>
+        </div>
+        <div class="css-chart" aria-label="Share of sample monthly payroll">
+          <div class="chart-row">
+            <span class="chart-lbl">Sneha Reddy (E1004)</span>
+            <div class="chart-track"><div class="chart-fill" style="--pct: 21.37%;"></div></div>
+            <span class="chart-val">&#8377;75,000.00</span>
+          </div>
+          <div class="chart-row">
+            <span class="chart-lbl">Remaining 7 records</span>
+            <div class="chart-track"><div class="chart-fill" style="--pct: 78.63%;"></div></div>
+            <span class="chart-val">&#8377;276,000.00</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Overview & Objectives -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Overview &amp; Business Problem</h2>
+          <p>Built a menu-driven Employee Management System in Python 3 allowing users to add, view, search, update, and remove employee records while maintaining salary and allowance information in memory.</p>
+          <p style="margin-top: 0.9rem;"><strong>Business problem:</strong> How can a small organization maintain employee information in a structured manner, reduce manual record handling, and perform basic payroll calculations reliably?</p>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Project Objectives</h2>
+          <ul>
+            <li>Maintain employee records in a structured dictionary format.</li>
+            <li>Enable employee search (ID or case-insensitive name) and record updates.</li>
+            <li>Validate employee IDs, departments, and numeric salary inputs.</li>
+            <li>Calculate monthly and annual employee compensation.</li>
+            <li>Generate consolidated payroll summaries.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Dataset Details -->
+      <section class="card">
+        <h2 class="block-title">Dataset Details (Sample Data)</h2>
+        <div class="kv-grid">
+          <div class="kv-item">
+            <div class="kv-label">Dataset Name</div>
+            <div class="kv-val">Employee Management Records</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Source</div>
+            <div class="kv-val">Manually entered sample records</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Records</div>
+            <div class="kv-val">8 sample employee records</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Attributes</div>
+            <div class="kv-val">5 fields (ID, name, department, salary, allowance)</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Data Structure</div>
+            <div class="kv-val">Python dictionary stored in program memory</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Departments</div>
+            <div class="kv-val">HR, Finance, IT, Sales</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process Flow -->
+      <section class="card">
+        <h2 class="block-title">Implementation Process</h2>
+        <ol class="process-flow">
+          <li class="process-step">
+            <span class="step-num">1</span>
+            <span class="step-name">Collect</span>
+            <span class="step-desc">Initialized an in-memory dictionary (<code>employees = {}</code>) capturing five employee attributes.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">2</span>
+            <span class="step-name">Clean</span>
+            <span class="step-desc">Added duplicate ID checks, department constraints, and numeric salary validation.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">3</span>
+            <span class="step-name">Model</span>
+            <span class="step-desc">Structured modular functions for add, view, search, update, and confirmed delete operations.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">4</span>
+            <span class="step-name">Analyse</span>
+            <span class="step-desc">Calculated monthly pay (salary + allowance) and annual pay (monthly &times; 12).</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">5</span>
+            <span class="step-name">Visualise</span>
+            <span class="step-desc">Output a formatted payroll summary showing headcount, total monthly pay, and highest earner.</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Insights & Recommendations -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Key Insights</h2>
+          <ul>
+            <li>Successfully managed 8 sample employee records with a consolidated monthly payroll of &#8377;351,000.00.</li>
+            <li>Identified Sneha Reddy (E1004) as the highest-paid employee at &#8377;75,000.00 per month.</li>
+            <li>Prevented duplicate employee IDs and invalid salary or department entries through input validation and exception handling.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Recommendations</h2>
+          <ul>
+            <li><span class="rec-tag">Suggestion</span>Integrate persistent storage using CSV, JSON, or a relational database.</li>
+            <li><span class="rec-tag">Suggestion</span>Add department-wise payroll breakdowns and attendance/leave tracking.</li>
+            <li><span class="rec-tag">Suggestion</span>Introduce user authentication, access controls, and exportable payroll reports.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Skills, Deliverables & Technical Notes -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Skills Demonstrated</h2>
+          <ul class="chip-list">
+            <li class="chip-3d">Python 3</li>
+            <li class="chip-3d">Dictionaries</li>
+            <li class="chip-3d">Modular Functions</li>
+            <li class="chip-3d">Input Validation</li>
+            <li class="chip-3d">Exception Handling</li>
+            <li class="chip-3d">Conditional Logic &amp; Loops</li>
+            <li class="chip-3d">Payroll Calculations</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Deliverables</h2>
+          <ul>
+            <li>Python source application &amp; menu interface</li>
+            <li>Sample employee records &amp; validation test cases</li>
+            <li>Project documentation</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="card">
+        <h2 class="block-title">Python Implementation Notes</h2>
+        <details class="tech-accordion">
+          <summary>Validation &amp; Compensation Logic</summary>
+          <div class="tech-accordion-body">
+            <ul>
+              <li>Prevents duplicate IDs when adding records to <code>employees = {}</code>.</li>
+              <li>Restricts department values to HR, Finance, IT, and Sales.</li>
+              <li>Supports search by exact ID or case-insensitive name lookup.</li>
+              <li>Computes monthly compensation as <code>salary + allowance</code> and annual compensation as <code>monthly * 12</code>.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+      <nav class="pager" aria-label="Project navigation">
+        <a class="pager-link" href="financial.html">
+          <span class="pager-dir">&larr; Previous project</span>
+          <span class="pager-name">Financial Performance Analysis</span>
+        </a>
+        <a class="pager-link next" href="sales-performance.html">
+          <span class="pager-dir">Next project &rarr;</span>
+          <span class="pager-name">Sales Performance Dashboard</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Naeem Ahmed &middot; Built with pure HTML5 &amp; CSS3</span>
+      <div class="footer-links">
+        <a href="../index.html#projects">All Projects</a>
+        <a href="https://www.linkedin.com/in/naeem-ahmed-163538a2" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/naeem1105" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

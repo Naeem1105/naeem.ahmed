@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hospital Performance Analysis (Power BI) — Naeem Ahmed</title>
+  <meta name="description" content="Power BI healthcare analytics dashboard examining hospital admissions, utilization, length of stay, and admission types with drillthrough views.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="theme-teal">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">NA</span>
+        <span>Naeem Ahmed</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#projects">Projects</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <details class="nav-mobile">
+        <summary>Menu</summary>
+        <div class="nav-mobile-panel">
+          <a href="../index.html">Home</a>
+          <a href="../index.html#projects">All Projects</a>
+          <a href="../index.html#contact">Contact</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="detail-hero">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../index.html#projects">Projects</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Hospital Performance Analysis</span>
+        <a class="back-link" href="../index.html#projects">&larr; Back to projects</a>
+      </nav>
+
+      <div class="card detail-header-card">
+        <div class="detail-meta-row">
+          <span class="eyebrow">Healthcare Analytics</span>
+          <span class="tool-tag">Power BI</span>
+          <span class="tool-tag">Power Query</span>
+          <span class="tool-tag">DAX</span>
+          <span class="status-badge status-completed">Completed</span>
+        </div>
+        <h1 class="detail-title">Hospital Performance Analysis</h1>
+        <p class="detail-subtitle">Interactive Power BI dashboard evaluating hospital admission volumes, utilization, average patient stay, and admission-type patterns with hospital-level drillthrough and tooltips.</p>
+      </div>
+    </section>
+
+    <div class="detail-stack">
+      <!-- Dashboard / Output FIRST (Withheld until headline figures are confirmed) -->
+      <section class="card showcase-card" aria-labelledby="output-heading">
+        <div class="showcase-header">
+          <h2 id="output-heading" class="showcase-title">Dashboard / Output</h2>
+          <span class="tool-tag">Preview paused</span>
+        </div>
+        <div class="preview-withheld" role="status">
+          <span class="preview-withheld-icon" aria-hidden="true">BI</span>
+          <h3 style="font-size: 1.15rem;">Dashboard screenshot temporarily hidden</h3>
+          <p style="max-width: 56ch;">The visual capture contains headline figures and admission-type percentages that are currently withheld pending final confirmation before public display.</p>
+        </div>
+      </section>
+
+      <!-- Overview & Objectives -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Overview &amp; Business Problem</h2>
+          <p>Developed an interactive Power BI dashboard to analyze hospital performance using hospital admission records and patient-related information. It evaluates admission volumes, utilization, average patient stay, and admission patterns across hospitals and regions.</p>
+          <p style="margin-top: 0.9rem;"><strong>Business problem:</strong> How can hospital administrators monitor patient admissions, compare hospital performance, and understand utilization patterns to support operational planning and resource allocation?</p>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Project Objectives</h2>
+          <ul>
+            <li>Monitor total patient admissions across hospitals.</li>
+            <li>Compare admission volumes among different hospitals.</li>
+            <li>Analyze average length of patient stay.</li>
+            <li>Understand Emergency, Elective, and OPD admission distributions.</li>
+            <li>Evaluate state-wise hospital admission patterns.</li>
+            <li>Explore hospital-level details via interactive drillthrough and tooltips.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Dataset Scope (Source & link intentionally omitted until confirmed) -->
+      <section class="card">
+        <h2 class="block-title">Project Scope</h2>
+        <div class="kv-grid">
+          <div class="kv-item">
+            <div class="kv-label">Domain</div>
+            <div class="kv-val">Healthcare Operations &amp; Admissions</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Identifier Field</div>
+            <div class="kv-val">MRD Number retained as record identifier</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Admission Categories</div>
+            <div class="kv-val">Emergency, Elective &amp; OPD</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Project Type</div>
+            <div class="kv-val">Business Intelligence &amp; Data Visualization</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process Flow -->
+      <section class="card">
+        <h2 class="block-title">Analytical Process</h2>
+        <ol class="process-flow">
+          <li class="process-step">
+            <span class="step-num">1</span>
+            <span class="step-name">Collect</span>
+            <span class="step-desc">Imported hospital admission records into Power BI Desktop.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">2</span>
+            <span class="step-name">Clean</span>
+            <span class="step-desc">Standardized dates, age, and stay fields while retaining MRD identifiers.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">3</span>
+            <span class="step-name">Model</span>
+            <span class="step-desc">Configured table relationships and filtering for hospital-level views.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">4</span>
+            <span class="step-name">Analyse</span>
+            <span class="step-desc">Built DAX measures for admissions, hospital count, average stay, and patient days.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">5</span>
+            <span class="step-name">Visualise</span>
+            <span class="step-desc">Created monthly trends, doughnut charts, slicers, drillthrough, and tooltips.</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Focus Areas & Recommendations (No unconfirmed figures/percentages) -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Analytical Focus Areas</h2>
+          <ul>
+            <li>Monthly admission trend tracking with interactive Year and Month slicers.</li>
+            <li>Hospital-wise comparisons covering admission volume and average length of stay.</li>
+            <li>Distribution comparisons across Emergency, Elective, and OPD admissions.</li>
+            <li>Hospital-level drillthrough pages and report tooltips for operational review.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Recommendations</h2>
+          <ul>
+            <li><span class="rec-tag">Suggestion</span>Monitor hospitals with higher admission volumes to support capacity planning.</li>
+            <li><span class="rec-tag">Suggestion</span>Evaluate hospitals with comparatively higher average patient stays.</li>
+            <li><span class="rec-tag">Suggestion</span>Review emergency admission patterns to support emergency department planning.</li>
+            <li><span class="rec-tag">Suggestion</span>Compare hospital utilization across states.</li>
+            <li><span class="rec-tag">Suggestion</span>Use monthly admission trends to support staffing and resource allocation.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Skills, Deliverables & DAX Notes -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Skills Demonstrated</h2>
+          <ul class="chip-list">
+            <li class="chip-3d">Power BI Desktop</li>
+            <li class="chip-3d">Power Query</li>
+            <li class="chip-3d">DAX Calculations</li>
+            <li class="chip-3d">Data Modeling</li>
+            <li class="chip-3d">KPI Development</li>
+            <li class="chip-3d">Healthcare Analytics</li>
+            <li class="chip-3d">Drillthrough &amp; Tooltips</li>
+            <li class="chip-3d">Operational Analysis</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Deliverables</h2>
+          <ul>
+            <li>Interactive Power BI dashboard &amp; PBIX model</li>
+            <li>DAX measures and table relationships</li>
+            <li>Hospital-level drillthrough pages &amp; report tooltips</li>
+            <li>Project documentation</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="card">
+        <h2 class="block-title">Power BI &amp; DAX Implementation Notes</h2>
+        <details class="tech-accordion">
+          <summary>DAX Measures &amp; Data Preparation</summary>
+          <div class="tech-accordion-body">
+            <p>Converted admission and discharge dates to proper date types, ensured age and duration of stay were numeric fields, retained MRD Number as an identifier, and built DAX measures for admissions, hospital count, average stay duration, and total patient days.</p>
+          </div>
+        </details>
+      </section>
+
+      <nav class="pager" aria-label="Project navigation">
+        <a class="pager-link" href="crime.html">
+          <span class="pager-dir">&larr; Previous project</span>
+          <span class="pager-name">Indian Crime Analysis &ndash; 2024</span>
+        </a>
+        <a class="pager-link next" href="ipl-powerbi.html">
+          <span class="pager-dir">Next project &rarr;</span>
+          <span class="pager-name">IPL Cricket Analytics</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Naeem Ahmed &middot; Built with pure HTML5 &amp; CSS3</span>
+      <div class="footer-links">
+        <a href="../index.html#projects">All Projects</a>
+        <a href="https://www.linkedin.com/in/naeem-ahmed-163538a2" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/naeem1105" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

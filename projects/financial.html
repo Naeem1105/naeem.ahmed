@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Financial Performance Analysis (Power BI) — Naeem Ahmed</title>
+  <meta name="description" content="Power BI financial performance dashboard tracking revenue, regional shares, countries, stores, and quarterly and monthly trends.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="theme-blue">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">NA</span>
+        <span>Naeem Ahmed</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#projects">Projects</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <details class="nav-mobile">
+        <summary>Menu</summary>
+        <div class="nav-mobile-panel">
+          <a href="../index.html">Home</a>
+          <a href="../index.html#projects">All Projects</a>
+          <a href="../index.html#contact">Contact</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="detail-hero">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../index.html#projects">Projects</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Financial Performance Analysis</span>
+        <a class="back-link" href="../index.html#projects">&larr; Back to projects</a>
+      </nav>
+
+      <div class="card detail-header-card">
+        <div class="detail-meta-row">
+          <span class="eyebrow">Finance &amp; Business Analytics</span>
+          <span class="tool-tag">Power BI</span>
+          <span class="tool-tag">Power Query</span>
+          <span class="tool-tag">DAX</span>
+          <span class="status-badge status-completed">Completed</span>
+        </div>
+        <h1 class="detail-title">Financial Performance Analysis</h1>
+        <p class="detail-subtitle">Consolidated Power BI dashboard bringing key revenue, regional, country, store, and period-over-period financial visuals into one interactive stakeholder view.</p>
+      </div>
+    </section>
+
+    <div class="detail-stack">
+      <!-- Dashboard / Output FIRST & LARGE -->
+      <section class="card showcase-card" aria-labelledby="output-heading">
+        <div class="showcase-header">
+          <h2 id="output-heading" class="showcase-title">Dashboard / Output</h2>
+          <span class="tool-tag">Click image to enlarge</span>
+        </div>
+        <button class="shot-trigger" type="button" popovertarget="fin-lightbox">
+          <img src="../Images/Financial%20Analysis%20Dashboard.png" alt="Financial Analysis Power BI dashboard showing Total Revenue of 127.41M, Average Revenue of 39.04K, 9 Countries, regional doughnut chart, country revenue combo chart, quarterly and monthly trends, and store treemap for 2019 and 2020" loading="lazy">
+          <span class="shot-hint">Click to enlarge</span>
+        </button>
+        <p class="shot-caption">Interactive slicers for Year (2019, 2020), Quarter (QTR 1&ndash;4), and Store Rank (Store 1&ndash;5) filter all revenue visuals across Asia, U.K., and U.S.A.</p>
+
+        <div id="fin-lightbox" class="lightbox" popover>
+          <div class="lightbox-bar">
+            <span class="lightbox-title">Financial Performance Analysis &mdash; Dashboard Screenshot</span>
+            <button class="lightbox-close" type="button" popovertarget="fin-lightbox" popovertargetaction="hide">Close</button>
+          </div>
+          <img src="../Images/Financial%20Analysis%20Dashboard.png" alt="Enlarged Financial Analysis Power BI dashboard">
+        </div>
+      </section>
+
+      <!-- Overview & Objectives -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Overview &amp; Business Problem</h2>
+          <p>Developed a financial performance dashboard in Power BI to consolidate key revenue indicators and trends in one view. Interactive filters allow stakeholders to drill into periods, regions, countries, and stores to spot patterns quickly.</p>
+          <p style="margin-top: 0.9rem;"><strong>Business problem:</strong> How can business managers and financial analysts monitor financial performance, identify changes over time, and evaluate regional and store-level contributions to support better planning?</p>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Project Objectives</h2>
+          <ul>
+            <li>Monitor revenue performance across reporting periods.</li>
+            <li>Compare performance across regions, countries, and stores.</li>
+            <li>Identify quarterly and monthly revenue trends.</li>
+            <li>Provide interactive slicers so stakeholders can drill into numbers quickly.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Process Flow -->
+      <section class="card">
+        <h2 class="block-title">Analytical Process</h2>
+        <ol class="process-flow">
+          <li class="process-step">
+            <span class="step-num">1</span>
+            <span class="step-name">Collect</span>
+            <span class="step-desc">Imported financial performance data into Power BI Desktop.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">2</span>
+            <span class="step-name">Clean</span>
+            <span class="step-desc">Reviewed column names, types, missing values, and duplicates in Power Query.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">3</span>
+            <span class="step-name">Model</span>
+            <span class="step-desc">Established clean data relationships supporting regional and time filters.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">4</span>
+            <span class="step-name">Analyse</span>
+            <span class="step-desc">Built DAX calculations for total and average revenue metrics.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">5</span>
+            <span class="step-name">Visualise</span>
+            <span class="step-desc">Designed KPI cards, doughnut, combo, area, and treemap visuals with slicers.</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- KPIs & CSS Chart (Strictly from visible dashboard screenshot) -->
+      <section class="card">
+        <h2 class="block-title">Dashboard Figures &amp; Regional Breakdown</h2>
+        <p style="margin-bottom: 1rem; font-size: 0.92rem;">Values below reflect the metrics displayed directly in the supplied 2019&ndash;2020 Power BI dashboard screenshot.</p>
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-val">127.41M</span>
+            <span class="kpi-lbl">Total Revenue</span>
+            <span class="kpi-note">Combined across 2019 &amp; 2020</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-val">39.04K</span>
+            <span class="kpi-lbl">Average Revenue</span>
+            <span class="kpi-note">Displayed on KPI card</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-val">9</span>
+            <span class="kpi-lbl">Total Countries</span>
+            <span class="kpi-note">Across 3 regions</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-val">2019&ndash;2020</span>
+            <span class="kpi-lbl">Slicer Years</span>
+            <span class="kpi-note">QTR 1&ndash;4 &amp; Store 1&ndash;5</span>
+          </div>
+        </div>
+
+        <div class="css-chart" aria-label="Total revenue by region from dashboard screenshot">
+          <div class="chart-row">
+            <span class="chart-lbl">Asia</span>
+            <div class="chart-track"><div class="chart-fill" style="--pct: 61.73%;"></div></div>
+            <span class="chart-val">78.65M</span>
+          </div>
+          <div class="chart-row">
+            <span class="chart-lbl">U.K.</span>
+            <div class="chart-track"><div class="chart-fill" style="--pct: 25.23%;"></div></div>
+            <span class="chart-val">32.14M</span>
+          </div>
+          <div class="chart-row">
+            <span class="chart-lbl">U.S.A.</span>
+            <div class="chart-track"><div class="chart-fill" style="--pct: 13.04%;"></div></div>
+            <span class="chart-val">16.62M</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Insights & Recommendations -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Key Insights</h2>
+          <ul>
+            <li>Asia accounts for the largest displayed regional revenue share (78.65M of 127.41M), followed by U.K. (32.14M) and U.S.A. (16.62M).</li>
+            <li>Quarter 1 displays the highest quarterly revenue shown (48M), tapering toward Quarter 3 (17M).</li>
+            <li>Store 1 leads store-level revenue (61.95M), followed by Store 4 (27.81M), Store 3 (19.87M), and Store 5 (12.15M).</li>
+            <li>Interactive Year, Quarter, and Store Rank slicers let stakeholders inspect fluctuations quickly.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Recommendations</h2>
+          <ul>
+            <li><span class="rec-tag">Suggestion</span>Monitor expenses alongside revenue to identify cost optimization opportunities.</li>
+            <li><span class="rec-tag">Suggestion</span>Evaluate business segments and top stores driving regional profitability.</li>
+            <li><span class="rec-tag">Suggestion</span>Investigate seasonal shifts between Q1 peaks and Q3 dips for budgeting and planning.</li>
+            <li><span class="rec-tag">Suggestion</span>Track revenue growth consistently across multiple reporting periods.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Skills, Deliverables & Notes -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Skills Demonstrated</h2>
+          <ul class="chip-list">
+            <li class="chip-3d">Power BI</li>
+            <li class="chip-3d">Power Query</li>
+            <li class="chip-3d">DAX Calculations</li>
+            <li class="chip-3d">Financial Data Analysis</li>
+            <li class="chip-3d">KPI Development</li>
+            <li class="chip-3d">Data Modeling</li>
+            <li class="chip-3d">Dashboard Design</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Deliverables</h2>
+          <ul>
+            <li>Interactive Power BI dashboard &amp; PBIX file</li>
+            <li>DAX calculations and data model</li>
+            <li>Dashboard screenshots and documentation</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="card">
+        <h2 class="block-title">Power BI &amp; DAX Implementation Notes</h2>
+        <details class="tech-accordion">
+          <summary>Visuals &amp; Slicer Architecture</summary>
+          <div class="tech-accordion-body">
+            <p>Combines KPI cards, a regional doughnut chart, a country revenue-and-average combo chart, a quarterly area chart, a monthly revenue trend chart, and a store treemap, all dynamically controlled by Year, Quarter, and Rank slicers.</p>
+          </div>
+        </details>
+      </section>
+
+      <nav class="pager" aria-label="Project navigation">
+        <a class="pager-link" href="ipl-sql.html">
+          <span class="pager-dir">&larr; Previous project</span>
+          <span class="pager-name">IPL Data Analysis using SQL</span>
+        </a>
+        <a class="pager-link next" href="employee.html">
+          <span class="pager-dir">Next project &rarr;</span>
+          <span class="pager-name">Employee Management System</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Naeem Ahmed &middot; Built with pure HTML5 &amp; CSS3</span>
+      <div class="footer-links">
+        <a href="../index.html#projects">All Projects</a>
+        <a href="https://www.linkedin.com/in/naeem-ahmed-163538a2" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/naeem1105" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

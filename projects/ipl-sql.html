@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IPL Data Analysis using SQL — Naeem Ahmed</title>
+  <meta name="description" content="SQL analysis of Indian Premier League data using joins, window functions, CASE statements, subqueries, and aggregate functions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="theme-violet">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">NA</span>
+        <span>Naeem Ahmed</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#projects">Projects</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <details class="nav-mobile">
+        <summary>Menu</summary>
+        <div class="nav-mobile-panel">
+          <a href="../index.html">Home</a>
+          <a href="../index.html#projects">All Projects</a>
+          <a href="../index.html#contact">Contact</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="detail-hero">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../index.html#projects">Projects</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">IPL Data Analysis using SQL</span>
+        <a class="back-link" href="../index.html#projects">&larr; Back to projects</a>
+      </nav>
+
+      <div class="card detail-header-card">
+        <div class="detail-meta-row">
+          <span class="eyebrow">Sports Analytics</span>
+          <span class="tool-tag">SQL</span>
+          <span class="tool-tag">Window Functions</span>
+          <span class="tool-tag">Joins</span>
+          <span class="status-badge status-completed">Completed</span>
+        </div>
+        <h1 class="detail-title">IPL Data Analysis using SQL</h1>
+        <p class="detail-subtitle">Structured SQL exploration of Indian Premier League match and player data to surface team trends, match outcomes, and top individual performers.</p>
+      </div>
+    </section>
+
+    <div class="detail-stack">
+      <!-- Dashboard / Output FIRST -->
+      <section class="card showcase-card" aria-labelledby="output-heading">
+        <div class="showcase-header">
+          <h2 id="output-heading" class="showcase-title">Analytical Output Overview</h2>
+          <span class="tool-tag">SQL Techniques Summary</span>
+        </div>
+        <div class="preview-withheld">
+          <span class="preview-withheld-icon" aria-hidden="true">SQL</span>
+          <h3 style="font-size: 1.15rem;">Query-based IPL Performance Analysis</h3>
+          <p style="max-width: 58ch;">This project focuses on relational querying using joins, aggregate functions, window functions, and CASE statements to examine team and player performance across match outcomes.</p>
+        </div>
+      </section>
+
+      <!-- Overview & Objectives -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Overview &amp; Business Problem</h2>
+          <p>Wrote SQL queries on an IPL (Indian Premier League) dataset using joins, aggregate functions, window functions, and CASE statements to analyze team and player performance, then summarized query results into clear insights on match outcomes, team trends, and top performers.</p>
+          <p style="margin-top: 0.9rem;"><strong>Business problem:</strong> How can relational SQL queries organize match and player records to answer repeatable questions about team performance, trends, and top contributors?</p>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Project Objectives</h2>
+          <ul>
+            <li>Analyze match outcomes and historical team trends using SQL.</li>
+            <li>Identify top-performing players across relevant metrics.</li>
+            <li>Combine related tables cleanly with SQL joins.</li>
+            <li>Translate query outputs into concise, business-ready summaries.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Analytical Process -->
+      <section class="card">
+        <h2 class="block-title">Analytical Process</h2>
+        <ol class="process-flow">
+          <li class="process-step">
+            <span class="step-num">1</span>
+            <span class="step-name">Collect</span>
+            <span class="step-desc">Prepared the IPL dataset for structured relational querying.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">2</span>
+            <span class="step-name">Clean</span>
+            <span class="step-desc">Handled categorical classifications and filtering logic with CASE statements.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">3</span>
+            <span class="step-name">Model</span>
+            <span class="step-desc">Combined match and player-level records using SQL joins.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">4</span>
+            <span class="step-name">Analyse</span>
+            <span class="step-desc">Applied aggregate functions and window functions for rankings and trends.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">5</span>
+            <span class="step-name">Visualise</span>
+            <span class="step-desc">Summarized query results into readable insights on teams and top performers.</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- SQL Techniques & Expandable Details -->
+      <section class="card">
+        <h2 class="block-title">SQL Techniques Used</h2>
+        <details class="tech-accordion" open>
+          <summary>Joins</summary>
+          <div class="tech-accordion-body">
+            <p>Used relational joins to bring together match context and player or team statistics for unified analysis.</p>
+          </div>
+        </details>
+        <details class="tech-accordion">
+          <summary>Aggregate Functions</summary>
+          <div class="tech-accordion-body">
+            <p>Applied grouping and aggregate functions to summarize team performance, match outcomes, and player totals.</p>
+          </div>
+        </details>
+        <details class="tech-accordion">
+          <summary>Window Functions</summary>
+          <div class="tech-accordion-body">
+            <p>Used window functions to compare performance, evaluate rankings, and analyze trends without collapsing row-level detail.</p>
+          </div>
+        </details>
+        <details class="tech-accordion">
+          <summary>CASE Statements</summary>
+          <div class="tech-accordion-body">
+            <p>Applied conditional CASE logic to classify match outcomes and segment analytical categories cleanly.</p>
+          </div>
+        </details>
+      </section>
+
+      <!-- Insights & Recommendations -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Key Insights</h2>
+          <ul>
+            <li>Structured query outputs summarized match outcomes across IPL fixtures.</li>
+            <li>Enabled direct review of team trends and top individual performers.</li>
+            <li>Demonstrated repeatable analytical logic across core SQL patterns.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Recommendations</h2>
+          <ul>
+            <li><span class="rec-tag">Suggestion</span>Publish annotated <code>.sql</code> scripts alongside sample query result tables for recruiter walkthroughs.</li>
+            <li><span class="rec-tag">Suggestion</span>Pair SQL summaries directly with the IPL Power BI dashboard for interactive visual exploration.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Skills & Deliverables -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Skills Demonstrated</h2>
+          <ul class="chip-list">
+            <li class="chip-3d">SQL Joins</li>
+            <li class="chip-3d">Window Functions</li>
+            <li class="chip-3d">CASE Statements</li>
+            <li class="chip-3d">Aggregate Functions</li>
+            <li class="chip-3d">Sports Analytics</li>
+            <li class="chip-3d">Insight Summarization</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Deliverables</h2>
+          <ul>
+            <li>Analytical SQL query set covering teams, players, and match outcomes</li>
+            <li>Written summary of findings and top-performer insights</li>
+          </ul>
+        </article>
+      </section>
+
+      <nav class="pager" aria-label="Project navigation">
+        <a class="pager-link" href="ipl-powerbi.html">
+          <span class="pager-dir">&larr; Previous project</span>
+          <span class="pager-name">IPL Cricket Analytics</span>
+        </a>
+        <a class="pager-link next" href="financial.html">
+          <span class="pager-dir">Next project &rarr;</span>
+          <span class="pager-name">Financial Performance Analysis</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Naeem Ahmed &middot; Built with pure HTML5 &amp; CSS3</span>
+      <div class="footer-links">
+        <a href="../index.html#projects">All Projects</a>
+        <a href="https://www.linkedin.com/in/naeem-ahmed-163538a2" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/naeem1105" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

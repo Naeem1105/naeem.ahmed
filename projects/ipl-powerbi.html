@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IPL Cricket Analytics (Power BI) — Naeem Ahmed</title>
+  <meta name="description" content="Interactive Power BI dashboard analyzing IPL historical data across 1,169 matches, ~374K runs, ~14K sixes, teams, players, and venues.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="theme-blue">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">NA</span>
+        <span>Naeem Ahmed</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#projects">Projects</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <details class="nav-mobile">
+        <summary>Menu</summary>
+        <div class="nav-mobile-panel">
+          <a href="../index.html">Home</a>
+          <a href="../index.html#projects">All Projects</a>
+          <a href="../index.html#contact">Contact</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <!-- 1 & 2. Breadcrumb + Header -->
+    <section class="detail-hero">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../index.html#projects">Projects</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">IPL Cricket Analytics</span>
+        <a class="back-link" href="../index.html#projects">&larr; Back to projects</a>
+      </nav>
+
+      <div class="card detail-header-card">
+        <div class="detail-meta-row">
+          <span class="eyebrow">Sports Analytics</span>
+          <span class="tool-tag">Power BI</span>
+          <span class="tool-tag">Power Query</span>
+          <span class="tool-tag">DAX</span>
+          <span class="status-badge status-completed">Completed</span>
+        </div>
+        <h1 class="detail-title">IPL Cricket Analytics</h1>
+        <p class="detail-subtitle">Interactive multi-page Power BI dashboard analyzing historical Indian Premier League data across team performance, individual player contributions, match statistics, and venue trends.</p>
+      </div>
+    </section>
+
+    <div class="detail-stack">
+      <!-- 3. Dashboard / Output FIRST & LARGE -->
+      <section class="card showcase-card" aria-labelledby="output-heading">
+        <div class="showcase-header">
+          <h2 id="output-heading" class="showcase-title">Dashboard / Output</h2>
+          <span class="tool-tag">Click image to enlarge</span>
+        </div>
+        <button class="shot-trigger" type="button" popovertarget="ipl-lightbox">
+          <img src="../Images/IPL%20Analytics.jpg" alt="IPL Overview Power BI dashboard showing participating teams, seasons, matches played, top 10 stadiums, noballs and wide balls trends, average runs per inning, umpires, and qualifying teams per season" loading="lazy">
+          <span class="shot-hint">Click to enlarge</span>
+        </button>
+        <p class="shot-caption">IPL Overview report page highlighting stadium usage, bowling extras trends, average runs per inning by season, umpire rankings, and qualifying teams.</p>
+
+        <div id="ipl-lightbox" class="lightbox" popover>
+          <div class="lightbox-bar">
+            <span class="lightbox-title">IPL Cricket Analytics &mdash; Dashboard Screenshot</span>
+            <button class="lightbox-close" type="button" popovertarget="ipl-lightbox" popovertargetaction="hide">Close</button>
+          </div>
+          <img src="../Images/IPL%20Analytics.jpg" alt="Enlarged IPL Overview Power BI dashboard">
+        </div>
+      </section>
+
+      <!-- 4. Overview, Business Problem & Objectives -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Overview &amp; Business Problem</h2>
+          <p>Developed an interactive IPL Cricket Analytics dashboard using historical Indian Premier League data to analyze team performance, individual player contributions, match statistics, and venue-related trends. Multiple analytical views allow users to compare seasons, teams, players, and match-level statistics.</p>
+          <p style="margin-top: 0.9rem;"><strong>Business problem:</strong> How can cricket analysts, team management, and sports enthusiasts use historical IPL data to understand team performance, evaluate player contributions, and identify patterns across seasons and venues?</p>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Project Objectives</h2>
+          <ul>
+            <li>Analyze team performance across IPL seasons.</li>
+            <li>Compare total runs, sixes, and match statistics.</li>
+            <li>Identify high-performing players.</li>
+            <li>Explore match-level information.</li>
+            <li>Analyze venue-wise match patterns.</li>
+            <li>Deliver an interactive experience with multiple report pages.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- 5. Dataset Details (Real values only) -->
+      <section class="card">
+        <h2 class="block-title">Dataset Details</h2>
+        <div class="kv-grid">
+          <div class="kv-item">
+            <div class="kv-label">Dataset Name</div>
+            <div class="kv-val">IPL Historical Match &amp; Ball-by-Ball Data</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Reporting Period</div>
+            <div class="kv-val">Historical IPL seasons represented in the dataset</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Data Format</div>
+            <div class="kv-val">CSV files</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Project Type</div>
+            <div class="kv-val">Business Intelligence &amp; Data Visualization</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Process Flow -->
+      <section class="card">
+        <h2 class="block-title">Analytical Process</h2>
+        <ol class="process-flow">
+          <li class="process-step">
+            <span class="step-num">1</span>
+            <span class="step-name">Collect</span>
+            <span class="step-desc">Imported historical IPL match and ball-by-ball CSV datasets into Power BI.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">2</span>
+            <span class="step-name">Clean</span>
+            <span class="step-desc">Reviewed and transformed match and player fields using Power Query.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">3</span>
+            <span class="step-name">Model</span>
+            <span class="step-desc">Created relationships between datasets to support team, player, and match analysis.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">4</span>
+            <span class="step-name">Analyse</span>
+            <span class="step-desc">Authored DAX measures for total runs, sixes, and matches played with season filters.</span>
+          </li>
+          <li class="process-step">
+            <span class="step-num">5</span>
+            <span class="step-name">Visualise</span>
+            <span class="step-desc">Built Home, Team, Player, Match Explorer, and Venue Insights report pages.</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 7. KPI Cards -->
+      <section class="card">
+        <h2 class="block-title">Key Performance Indicators</h2>
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-val">1,169</span>
+            <span class="kpi-lbl">Matches Played</span>
+            <span class="kpi-note">Total matches represented</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-val">~374K</span>
+            <span class="kpi-lbl">Total Runs</span>
+            <span class="kpi-note">Aggregate runs in the dataset</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-val">~14K</span>
+            <span class="kpi-lbl">Total Sixes</span>
+            <span class="kpi-note">Aggregate sixes scored</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-val">175</span>
+            <span class="kpi-lbl">Highest Individual Score</span>
+            <span class="kpi-note">Peak individual score displayed</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Key Insights & Recommendations -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Key Insights</h2>
+          <ul>
+            <li>The report covers 1,169 matches and approximately 374K aggregate runs.</li>
+            <li>Approximately 14K sixes are recorded across the analyzed matches, with a highest individual score of 175.</li>
+            <li>Team-wise visuals allow direct comparisons of run contributions across franchises.</li>
+            <li>Season-wise views highlight shifts in match volumes and scoring trends over time.</li>
+            <li>Player and venue pages add granular context for historical IPL performance.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Recommendations</h2>
+          <ul>
+            <li><span class="rec-tag">Suggestion</span>Use team performance comparisons to understand long-term competitive trends.</li>
+            <li><span class="rec-tag">Suggestion</span>Evaluate player contributions using consistent performance metrics across seasons.</li>
+            <li><span class="rec-tag">Suggestion</span>Analyze venue statistics to understand historical match scoring patterns.</li>
+            <li><span class="rec-tag">Suggestion</span>Compare teams across multiple seasons rather than relying on a single season snapshot.</li>
+            <li><span class="rec-tag">Suggestion</span>Use match-level exploration to investigate factors associated with match outcomes.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- 9. Skills, Deliverables & Expandable Technical Notes -->
+      <section class="detail-two-col">
+        <article class="card">
+          <h2 class="block-title">Skills Demonstrated</h2>
+          <ul class="chip-list">
+            <li class="chip-3d">Power BI Desktop</li>
+            <li class="chip-3d">Power Query</li>
+            <li class="chip-3d">DAX</li>
+            <li class="chip-3d">Data Modeling</li>
+            <li class="chip-3d">Sports Data Analytics</li>
+            <li class="chip-3d">Trend Analysis</li>
+            <li class="chip-3d">Interactive Report Navigation</li>
+            <li class="chip-3d">Data Visualization</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2 class="block-title">Deliverables</h2>
+          <ul>
+            <li>Interactive Power BI dashboard</li>
+            <li>Home, Team Analysis, and Player Analysis pages</li>
+            <li>Match Explorer and Venue Insights pages</li>
+            <li>DAX measures and relational data model</li>
+            <li>Dashboard screenshots and project documentation</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="card">
+        <h2 class="block-title">Power BI &amp; DAX Implementation Notes</h2>
+        <details class="tech-accordion">
+          <summary>DAX Measures &amp; Analytical Scope</summary>
+          <div class="tech-accordion-body">
+            <p>Core measures calculate total runs, total sixes, and matches played across filtered seasons, teams, players, and venues, paired with combined match-and-runs trend visuals, bar/column charts, line charts, and doughnut charts.</p>
+          </div>
+        </details>
+        <details class="tech-accordion">
+          <summary>Report Navigation &amp; Visual Design</summary>
+          <div class="tech-accordion-body">
+            <p>Designed with multi-page navigation and interactive slicers so non-technical viewers can jump between Home, Team Analysis, Player Analysis, Match Explorer, and Venue Insights without complex filters.</p>
+          </div>
+        </details>
+      </section>
+
+      <!-- 10. Previous / Next -->
+      <nav class="pager" aria-label="Project navigation">
+        <a class="pager-link" href="hospital.html">
+          <span class="pager-dir">&larr; Previous project</span>
+          <span class="pager-name">Hospital Performance Analysis</span>
+        </a>
+        <a class="pager-link next" href="ipl-sql.html">
+          <span class="pager-dir">Next project &rarr;</span>
+          <span class="pager-name">IPL Data Analysis using SQL</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Naeem Ahmed &middot; Built with pure HTML5 &amp; CSS3</span>
+      <div class="footer-links">
+        <a href="../index.html#projects">All Projects</a>
+        <a href="https://www.linkedin.com/in/naeem-ahmed-163538a2" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/naeem1105" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
